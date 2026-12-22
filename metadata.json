@@ -1,0 +1,6 @@
+{
+  "name": "Samar Editz",
+  "description": "Photo and video editing studio with free reel templates, AI editing, background removal, and local project saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
